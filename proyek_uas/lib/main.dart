@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'modul 7/modul_07_app.dart';
+import 'project/modul_07_app.dart';
 
 void main() {
   runApp(const Modul07App());
