@@ -1,6 +1,6 @@
-import '../domain/repository_tugas.dart';
-import '../domain/tugas.dart';
-import '../domain/kegagalan.dart';
+import 'repository_tugas.dart';
+import 'tugas.dart';
+import '../view/kegagalan.dart';
 
 class FakeRepositoriTugas implements RepositoriTugas {
   FakeRepositoriTugas({List<Tugas>? dataAwal})

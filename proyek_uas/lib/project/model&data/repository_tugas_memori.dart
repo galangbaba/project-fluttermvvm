@@ -1,6 +1,6 @@
-import '../domain/kegagalan.dart';
-import '../domain/repository_tugas.dart';
-import '../domain/tugas.dart';
+import '../view/kegagalan.dart';
+import 'repository_tugas.dart';
+import 'tugas.dart';
 import 'sumber_tugas_memori.dart';
 
 class RepositoriTugasMemori implements RepositoriTugas {

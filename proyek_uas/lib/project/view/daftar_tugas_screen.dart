@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 
-import '../domain/tugas.dart';
-import '../presentation/state_daftar_tugas.dart';
-import '../presentation/view_model_daftar_tugas.dart';
-import '../widgets/kartu_tugas.dart';
+import '../model&data/tugas.dart';
+import '../view model/state_daftar_tugas.dart';
+import '../view model/view_model_daftar_tugas.dart';
+import 'kartu_tugas.dart';
 
 class DaftarTugasScreen extends StatefulWidget {
   const DaftarTugasScreen({super.key, required this.viewModel});

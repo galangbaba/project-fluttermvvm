@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import '../domain/tugas.dart';
+import '../model&data/tugas.dart';
 
 class KartuTugas extends StatelessWidget {
   const KartuTugas({

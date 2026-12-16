@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 
-import '../domain/kegagalan.dart';
-import '../domain/repository_tugas.dart';
-import '../domain/tugas.dart';
+import '../view/kegagalan.dart';
+import '../model&data/repository_tugas.dart';
+import '../model&data/tugas.dart';
 import 'state_daftar_tugas.dart';
 
 class ViewModelDaftarTugas extends ChangeNotifier {

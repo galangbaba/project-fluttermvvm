@@ -1,4 +1,4 @@
-import '../domain/tugas.dart';
+import '../model&data/tugas.dart';
 
 // Status pemuatan dan status kosong dipisahkan: daftar kosong tetap siap.
 enum StatusMuat { awal, memuat, siap, gagal }

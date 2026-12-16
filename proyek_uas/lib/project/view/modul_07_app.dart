@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 
-import 'data/repository_tugas_memori.dart';
-import 'data/sumber_tugas_memori.dart';
-import 'domain/repository_tugas.dart';
-import 'presentation/view_model_daftar_tugas.dart';
-import 'screens/daftar_tugas_screen.dart';
+import '../model&data/repository_tugas_memori.dart';
+import '../model&data/sumber_tugas_memori.dart';
+import '../model&data/repository_tugas.dart';
+import '../view model/view_model_daftar_tugas.dart';
+import 'daftar_tugas_screen.dart';
 
 class Modul07App extends StatefulWidget {
   const Modul07App({super.key});
